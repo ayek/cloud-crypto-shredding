@@ -1,0 +1,114 @@
+{
+  "contractName": "DeletionAuditLog",
+  "compiler": "solc 0.8.24",
+  "evmVersion": "paris",
+  "optimizer": {
+    "enabled": true,
+    "runs": 200
+  },
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "recordKey",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "eventHash",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "deletedAt",
+          "type": "string"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "recorder",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "blockTimestamp",
+          "type": "uint256"
+        }
+      ],
+      "name": "DeletionRecorded",
+      "type": "event"
+    },
+    {
+      "inputs": [],
+      "name": "entryCount",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "recordKey",
+          "type": "bytes32"
+        }
+      ],
+      "name": "getDeletion",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "eventHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "uint256",
+          "name": "blockTimestamp",
+          "type": "uint256"
+        },
+        {
+          "internalType": "address",
+          "name": "recorder",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "recordKey",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "eventHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "string",
+          "name": "deletedAt",
+          "type": "string"
+        }
+      ],
+      "name": "recordDeletion",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x608060405234801561001057600080fd5b5061039a806100206000396000f3fe608060405234801561001057600080fd5b50600436106100415760003560e01c80630cbb0f83146100465780630ce258661461006257806361c28e08146100bf575b600080fd5b61004f60015481565b6040519081526020015b60405180910390f35b61009b610070366004610264565b60009081526020819052604090208054600182015460029092015490926001600160a01b0390911690565b6040805193845260208401929092526001600160a01b031690820152606001610059565b6100d26100cd36600461027d565b6100d4565b005b826101315760405162461bcd60e51b815260206004820152602260248201527f44656c6574696f6e41756469744c6f673a20656d707479206576656e742068616044820152610e6d60f31b60648201526084015b60405180910390fd5b600084815260208190526040902054156101aa5760405162461bcd60e51b815260206004820152603460248201527f44656c6574696f6e41756469744c6f673a20656e74727920616c7265616479206044820152736578697374732028617070656e642d6f6e6c792960601b6064820152608401610128565b60408051606081018252848152426020808301918252338385019081526000898152918290529381209251835590516001808401919091559251600290920180546001600160a01b0319166001600160a01b039093169290921790915581548291906102179083906102fd565b9091555050604051339085907f108c57eb6d60eb22a8e8629c254cdc9f1afb351967ee0e615038cad37a2580e690610256908790879087904290610324565b60405180910390a350505050565b60006020828403121561027657600080fd5b5035919050565b6000806000806060858703121561029357600080fd5b8435935060208501359250604085013567ffffffffffffffff808211156102b957600080fd5b818701915087601f8301126102cd57600080fd5b8135818111156102dc57600080fd5b8860208285010111156102ee57600080fd5b95989497505060200194505050565b8082018082111561031e57634e487b7160e01b600052601160045260246000fd5b92915050565b848152606060208201528260608201528284608083013760006080848301015260006080601f19601f86011683010190508260408301529594505050505056fea2646970667358221220282436b90cfc882ef28ed7ff83b68905a436f90c94f15ba070772ad4198a31ce64736f6c63430008180033"
+}

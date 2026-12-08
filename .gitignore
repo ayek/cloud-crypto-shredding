@@ -1,0 +1,44 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+.pgpass
+*.pem
+*.key
+credentials
+.aws/
+*secret*
+*mnemonic*
+
+# Ganache & blockchain local state
+ganache_db/
+*.ldb
+exp4_tamper_state/
+state/
+deployments*.json
+
+# Experiment outputs
+results*/
+!results_summary/
+*.log
+pgb/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+#Editors/ OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
